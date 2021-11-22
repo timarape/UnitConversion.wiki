@@ -1,4 +1,6 @@
 # Welcome to the AyoAssesment wiki!
+***
+
 
 # Setup Steps
 
@@ -6,21 +8,24 @@
 * Rebuild the solution
 * Set ConvertMetric.API as start_up project
 
+
 Open package mamager and run the following 
 _(NB. Default project should be ConvertMetric.Data on the package manager console)_
 
 1. Add-Migration InititialMigration
 1. Update-Database
 
+
 **Seed the database by running the below against the newly created Metric Db**
-=======================================================================================
+===============================================================================
+
+
 USE [Metric]
 GO
 INSERT INTO [dbo].[Formuae]
            ([Name]
            ,[Syntax])
-     VALUES
-           ('f to c','((5/9)*(F-32))'),
+     VALUES('f to c','((5/9)*(F-32))'),
 		   ('f to k','((F+459.67)*(5/9))'),
 
 		   ('c to f','((C*9/5)+32)'),
@@ -71,7 +76,7 @@ INSERT INTO [dbo].[Formuae]
 		   
 GO
 
-==============================================================================================
+=====================================================================================
 
 USE [Metric]
 GO
