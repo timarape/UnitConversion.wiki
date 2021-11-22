@@ -16,7 +16,6 @@ _(NB. Default project should be ConvertMetric.Data on the package manager consol
 =========================================================================================
 USE [Metric]
 GO
-
 INSERT INTO [dbo].[Formuae]
            ([Name]
            ,[Syntax])
@@ -71,10 +70,11 @@ INSERT INTO [dbo].[Formuae]
 		   ('t to kg','t*100')
 		   
 GO
+
 ====================================================================================================
+
 USE [Metric]
 GO
-
 INSERT INTO [dbo].[Length]
            ([Unit]
            ,[FormulaId])
@@ -83,16 +83,20 @@ INSERT INTO [dbo].[Length]
 			('m',3),
 			('km',4)
 GO
+
 ============================================================================================================================
 **Run the below script against the newly created Metric Db to create the stored procedure "GetFormula"**
 
-USE [Metric] GO
+USE [Metric] 
+
+GO
 INSERT INTO [dbo].[Length] ([Unit] ,[FormulaId]) VALUES('mm',1), ('cm',2), ('m',3), ('km',4) 
 GO
 
 **Run the below script against the newly created Metric Db to create the stored procedure "GetFormula"**
 
-USE Metric GO
+USE Metric 
+GO
 CREATE PROCEDURE dbo.Getformula @converstionName nvarchar(30)
 AS 
 SELECT Syntax 
