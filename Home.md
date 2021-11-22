@@ -13,7 +13,7 @@ _(NB. Default project should be ConvertMetric.Data on the package manager consol
 1. Update-Database
 
 **Seed the database by running the below against the newly created Metric Db**
-=========================================================================================
+=======================================================================================
 USE [Metric]
 GO
 INSERT INTO [dbo].[Formuae]
@@ -71,7 +71,7 @@ INSERT INTO [dbo].[Formuae]
 		   
 GO
 
-====================================================================================================
+==============================================================================================
 
 USE [Metric]
 GO
@@ -84,7 +84,8 @@ INSERT INTO [dbo].[Length]
 			('km',4)
 GO
 
-============================================================================================================================
+==================================================================================================
+
 **Run the below script against the newly created Metric Db to create the stored procedure "GetFormula"**
 
 USE [Metric] 
